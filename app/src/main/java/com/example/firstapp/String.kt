@@ -1,12 +1,12 @@
 package com.example.firstapp
 
 fun main(){
-    val name : String = "Manjil Basnet"
+    val name : String = "Rohit Sharma"
     print("${name.length}\n")
     val len : Int = name.length
-    val name2 : String = "Manjil Basnet"
-    val name3 : String = "No"
-    val name4 : String = "    hello   "
+    val name2 : String = "Rohit Sharma"
+    val name3 : String = "Noooo"
+    val name4 : String = "    Heyaa   "
     print("${name.equals(name2)}\n")
     print("${name.equals(name3)}\n")
     print(name3.isEmpty())

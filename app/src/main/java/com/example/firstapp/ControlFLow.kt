@@ -75,7 +75,7 @@ fun main(){
 //    Infinite Loop
 
 //    var num = Random.nextInt(0,1000)
-//    println("Enter any num from 0 to 1000")
+//    println("Enter  num from 0 to 1000")
 //    while (2 > 1){
 //        var userGuess : Int = readln().toInt()
 //        if(userGuess == num){

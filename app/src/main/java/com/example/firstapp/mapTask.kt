@@ -7,21 +7,21 @@ fun main(){
     println("Enter the word for the meaning: ")
     val word = readln()
     val dict = mapOf(
-        "Hello" to "A greeting used to express welcome or start a conversation.",
-        "World" to "The earth, together with all of its countries and peoples.",
-        "Code" to "A system of words, letters, or symbols used to represent others (often refers to computer instructions).",
-        "Data" to "Facts and statistics collected together for reference or analysis.",
-        "Input" to "What is put in, taken in, or operated on by any process or system.",
-        "Output" to "The result or product of a process or system.",
-        "Variable" to "A data location that stores a value which can be changed.",
-        "Function" to "A block of organized, reusable code that performs a single, related action.",
-        "Loop" to "A sequence of instructions that is continually repeated until a certain condition is reached.",
-        "Equal" to "Being the same in quantity, size, degree, or value.",
-        "Boolean" to "A data type having only two values: true or false.",
-        "Integer" to "A whole number (not a fraction) that can be positive, negative, or zero.",
-        "String" to "A sequence of characters (e.g., letters, numbers, symbols).",
-        "List" to "A simple collection that stores an ordered sequence of items.",
-        "Return" to "To give or send something back (in programming, usually the result of a function)."
+        "Hello" to "A word used to say hi or grab someone's attention.",
+        "World" to "The planet we live on along with all its lands and people.",
+        "Code" to "Instructions written to make a computer perform tasks.",
+        "Data" to "Information collected for study, reference, or analysis.",
+        "Input" to "Information or signals that are sent into a system or program.",
+        "Output" to "The result produced by a system after processing input.",
+        "Variable" to "A named storage that holds data which can change over time.",
+        "Function" to "A reusable set of instructions that accomplishes a task.",
+        "Loop" to "A programming structure that repeats actions until a condition is met.",
+        "Equal" to "When two or more things are the same in value or status.",
+        "Boolean" to "A type of value that can only be true or false.",
+        "Integer" to "A whole number without fractions or decimals.",
+        "String" to "A series of characters grouped together, like words or text.",
+        "List" to "An ordered collection where items are stored in sequence.",
+        "Return" to "To send a value back from a function after execution."
     )
 
     println("$word : ${dict[word]}")

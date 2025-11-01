@@ -6,10 +6,10 @@ fun main(){
     var age : Int= 1
     var age2 = 2
 
-    var firstName : String = "Manjil"
-    val lastName : String = "Basnet"
+    var firstName : String = "Rohit"
+    val lastName : String = "Great"
 
-    firstName = "Basnet"
+    firstName = "Sharma"
 
     val pass : Boolean = true
     var fail = false

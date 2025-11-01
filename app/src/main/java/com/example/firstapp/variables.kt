@@ -1,12 +1,12 @@
 package com.example.firstapp
 
 fun main(){
-    var age = 18 // Mutable
+    var age = 21 // Mutable
     // Types of variables
     // 1. Mutable - var
     // 2. Immutable - val
-    val name = "Manjil" // Immutable
-    age = 19
+    val name = "Rohit" // Immutable
+    age = 21
     print("$name \n")
     print("$age")
 }
